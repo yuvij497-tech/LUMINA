@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Lumina Dental Studio",
+  "description": "Luxury cosmetic dentistry and smile design in Beverly Hills. Crafting Extraordinary Smiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

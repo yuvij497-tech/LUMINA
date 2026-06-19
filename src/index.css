@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-ivory: #FAFAF8;
+  --color-stone: #F1F1EE;
+  --color-obsidian: #121212;
+  --color-charcoal: #121212;
+  --color-ash: #5E5E5E;
+  --color-gold: #D9C9A3;
+  --color-platinum: #B8BDC4;
+}
+
+body {
+  background-color: var(--color-ivory);
+  color: var(--color-charcoal);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Typography Utilities */
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Custom easing class for premium feel */
+.transition-luxury {
+  transition-duration: 700ms;
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Hide scrollbar for a cleaner Awwwards-style experience, but keep functionality */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-ivory);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-platinum);
+  border-radius: 4px;
+}
+.dark-section::-webkit-scrollbar-track {
+  background: var(--color-obsidian);
+}
